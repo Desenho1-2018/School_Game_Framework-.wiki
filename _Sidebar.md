@@ -7,7 +7,7 @@
 
 ***
 
-# Gestão de Projeto
+# Gestão de Projeto  :date:  
 * [Cronograma](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Cronograma)
 * [Detalhamento Metodológico](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Detalhamento-Metodol%C3%B3gico)
     * [Processo](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Processo)
@@ -23,13 +23,13 @@
    * [Plano de Gestão e Configuração de Software](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gest%C3%A3o-e-Configura%C3%A7%C3%A3o-de-Software)
 
 ---------------------------------------
-# Engenharia de Requisitos
+# Engenharia de Requisitos :dart: 
 ## Elicitação
 
 * [Criação do Plano de Elicitação](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Reuni%C3%A3o-de-Cria%C3%A7%C3%A3o-do-Plano)
 * [Plano de Elicitação](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Elicita%C3%A7%C3%A3o)
 
-### Técnicas Aplicadas
+### Técnicas Aplicadas 
 
 * [Rich Picture](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Rich-Pictures)
 * [5W2H](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/5W2H)
@@ -45,9 +45,9 @@
 ## Modelagem de Requisitos
    * [Cenários](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Cen%C3%A1rios)
    * [Léxicos](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L%C3%A9xicos)
-   * [NFR](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/NFR)
-   * [i* - Strategic Dependency Model](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Strategic-Dependency-Model)
-   * [i* - Strategic Rationale Model](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Strategic-Rationale-Model)
+   * [NFR](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/NFR) :cloud: 
+   * [i* - Strategic Dependency Model](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Strategic-Dependency-Model) :star: 
+   * [i* - Strategic Rationale Model](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Strategic-Rationale-Model) :star2: 
 
 ----------------------------------------  
 
@@ -75,7 +75,7 @@
 * [Apresentação 1](https://drive.google.com/open?id=1-91vDaokx2A-e2Tw9warI8u0oWq3xbe9TZq1Skhqm2g)
 
 ------------------------------------------
-## Framework
+## Framework :electric_plug: 
 * [Classificação](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Classifica%C3%A7%C3%A3o)
 * [Especificação](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Especifica%C3%A7%C3%A3o)
 * [Documento de Arquitetura](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Documento-de-Arquitetura)
