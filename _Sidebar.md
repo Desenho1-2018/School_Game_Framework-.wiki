@@ -1,4 +1,4 @@
-# [School Game Framework](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/_new?wiki%5Bname%5D=_Sidebar)
+# [School Game Framework](https://github.com/Desenho1-2018/School_Game_Framework-/wiki)
 ## [FGA - The Endless Game](https://github.com/Desenho1-2018/FGA-The-Endless-Game)
 
 ![FGA](https://i.imgur.com/CG5PDXg.png)
