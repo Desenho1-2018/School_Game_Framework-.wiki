@@ -14,10 +14,10 @@
 
 ### Técnicas Aplicadas 
 
-* [Rich Picture](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Rich-Pictures)
-* [5W2H](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/5W2H)
-* [Questionário](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Question%C3%A1rio)
-* [Etnografia e Introspecção](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Etnografia-e-Introspec%C3%A7%C3%A3o)
+* [Rich Picture](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Rich-Pictures)
+* [5W2H](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/5W2H)
+* [Questionário](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Question%C3%A1rio)
+* [Etnografia e Introspecção](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Etnografia-e-Introspec%C3%A7%C3%A3o)
 * [Brainstorming de Elicitação](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Brainstorming-de-Elicita%C3%A7%C3%A3o)
 * [MoSCoW](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/MoSCoW)
 * [Backlog de Requisitos](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Brainstorming-de-Elicita%C3%A7%C3%A3o#backlog-de-requisitos)
