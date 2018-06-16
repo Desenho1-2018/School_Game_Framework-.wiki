@@ -63,6 +63,7 @@
 * [Classificação](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Classifica%C3%A7%C3%A3o)
 * [Especificação](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Especifica%C3%A7%C3%A3o)
 * [Documento de Arquitetura](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Documento-de-Arquitetura)
+* [Como Usar](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Como-usar)
 
 ------------------------------------------
 ## Material de Apoio
