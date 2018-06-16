@@ -6,23 +6,6 @@
 * [Game Design Document](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Game-Design-Document)
 
 ***
-
-# Gestão de Projeto  :date:  
-* [Cronograma](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Cronograma)
-* [Detalhamento Metodológico](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Detalhamento-Metodol%C3%B3gico)
-    * [Processo](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Processo)
-* [Folha de Estilo - Java](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Folha-de-estilo-para-a-linguagem-Java)
-* Planos de Gestão
-   * [Plano de Gerenciamento do Escopo](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-do-Escopo)
-   * [Plano de Tempo](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Tempo)
-   * [Plano de Custos](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Custos)
-   * [Plano de Recursos Humanos](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Recursos-Humanos)
-   * [Plano de Comunicação](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Comunica%C3%A7%C3%A3o)
-   * [Plano de Gerenciamento de Riscos](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-de-Riscos)
-   * [Plano de Partes Interessadas](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Partes-Interessadas)
-   * [Plano de Gestão e Configuração de Software](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gest%C3%A3o-e-Configura%C3%A7%C3%A3o-de-Software)
-
----------------------------------------
 # Engenharia de Requisitos :dart: 
 ## Elicitação
 
