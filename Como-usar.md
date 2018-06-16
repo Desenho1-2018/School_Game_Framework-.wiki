@@ -1,3 +1,11 @@
+| Data | Versão | Descrição | Autor(es) |
+|:----:|:------:|:---------:|:-----:|
+|16/06/2018|1.0|Criação do documento|Iolane Andrade|
+|16/06/2018|1.1|Contextualização e ferramentas|Iolane Andrade|
+|16/06/2018|1.2|como usar|Iolane Andrade|
+
+
+
 ### Contextualizando 
 
 <p align = "justify"> O produto foi desenvolvido em java, com a utilização da IDE Eclipse. o School Game Framework é voltado para a criação de jogos de estratégia de perguntas e respostas e coleta de itens. Este tutorial está baseado no uso da IDE Eclipse. </p>
