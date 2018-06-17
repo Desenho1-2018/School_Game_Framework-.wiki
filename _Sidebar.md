@@ -57,6 +57,7 @@
 * [Especificação](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Especifica%C3%A7%C3%A3o)
 * [Documento de Arquitetura](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Documento-de-Arquitetura)
 * [Como Usar](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Como-usar)
+* [Coding Dojo](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Coding-Dojo)
 
 ------------------------------------------
 ## Material de Apoio
