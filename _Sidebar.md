@@ -1,5 +1,6 @@
 # [School Game Framework](https://github.com/Desenho1-2018/School_Game_Framework-/wiki)
-------------------------------------------
+![FGA](https://i.imgur.com/CG5PDXg.png)
+
 ## Framework :electric_plug: 
 * [Documentação](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Documenta%C3%A7%C3%A3o)
 * [Classificação](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Classifica%C3%A7%C3%A3o)
@@ -20,8 +21,6 @@
 
 ----------------------------------------
 ## [FGA - The Endless Game](https://github.com/Desenho1-2018/FGA-The-Endless-Game)
-![FGA](https://i.imgur.com/CG5PDXg.png)
-* [Game Design Document](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Game-Design-Document)
 
 ***
 # Engenharia de Requisitos :dart: 
@@ -29,6 +28,7 @@
 
 * [Criação do Plano de Elicitação](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Reuni%C3%A3o-de-Cria%C3%A7%C3%A3o-do-Plano)
 * [Plano de Elicitação](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Elicita%C3%A7%C3%A3o)
+* [Game Design Document](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Game-Design-Document)
 
 ### Técnicas Aplicadas 
 
