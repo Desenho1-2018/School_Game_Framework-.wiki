@@ -1,7 +1,7 @@
 # [School Game Framework](https://github.com/Desenho1-2018/School_Game_Framework-/wiki)
 ![FGA](https://i.imgur.com/CG5PDXg.png)
 
-## Framework :electric_plug: 
+# Framework :electric_plug: 
 * [Documentação](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Documenta%C3%A7%C3%A3o)
 * [Classificação](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Classifica%C3%A7%C3%A3o)
 * [Especificação](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Especifica%C3%A7%C3%A3o)
