@@ -1,8 +1,26 @@
 # [School Game Framework](https://github.com/Desenho1-2018/School_Game_Framework-/wiki)
+------------------------------------------
+## Framework :electric_plug: 
+* [Documentação](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Documenta%C3%A7%C3%A3o)
+* [Classificação](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Classifica%C3%A7%C3%A3o)
+* [Especificação](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Especifica%C3%A7%C3%A3o)
+* [Documento de Arquitetura](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Documento-de-Arquitetura)
+* [Como Usar](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Como-usar)
+* [Coding Dojo](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Coding-Dojo)
+
+----------------------------------------
+## Padrões de Projeto
+* [GRASP](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Padr%C3%B5es-GRASP)  
+* [GOFs](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Padr%C3%B5es-GOFs)
+
+----------------------------------------  
+## Modelagem
+   * [Diagrama de Classe](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Diagrama-de-Classes)
+   * [Diagrama de Sequência](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Diagrama-de-Sequencia)
+
+----------------------------------------
 ## [FGA - The Endless Game](https://github.com/Desenho1-2018/FGA-The-Endless-Game)
-
 ![FGA](https://i.imgur.com/CG5PDXg.png)
-
 * [Game Design Document](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Game-Design-Document)
 
 ***
@@ -21,7 +39,6 @@
 * [Brainstorming de Elicitação](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Brainstorming-de-Elicita%C3%A7%C3%A3o)
 * [MoSCoW](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/MoSCoW)
 * [Backlog de Requisitos](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Brainstorming-de-Elicita%C3%A7%C3%A3o#backlog-de-requisitos)
-------------------------------
 * [Backlog de Histórias de Usuário](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Backlog-de-Hist%C3%B3rias-de-Usu%C3%A1rio)
 
 ----------------------------------------
@@ -35,30 +52,7 @@
 ----------------------------------------  
 
 ## Diagramas Dinâmicos  
+* [Storyboard](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Storyboard)  
 
-[Storyboard](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Storyboard)  
-
-----------------------------------------
-
-## Padrões de Projeto
-
-  * [GRASP](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Padr%C3%B5es-GRASP)  
-  * [GOFs](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Padr%C3%B5es-GOFs)
-
-----------------------------------------  
-## Modelagem do Sistema
-   * [Diagrama de Classe](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Diagrama-de-Classes)
-   * [Diagrama de Sequência](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Diagrama-de-Sequencia)
-
-------------------------------------------
-## Framework :electric_plug: 
-* [Documentação](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Documenta%C3%A7%C3%A3o)
-* [Classificação](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Classifica%C3%A7%C3%A3o)
-* [Especificação](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Especifica%C3%A7%C3%A3o)
-* [Documento de Arquitetura](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Documento-de-Arquitetura)
-* [Como Usar](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Como-usar)
-* [Coding Dojo](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Coding-Dojo)
-
-------------------------------------------
 ## Material de Apoio
 * [Tutorial JPlay](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Tutorial-JPlay---UFF---Ci%C3%AAncia-da-Computa%C3%A7%C3%A3o)
