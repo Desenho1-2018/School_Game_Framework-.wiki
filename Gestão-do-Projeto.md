@@ -8,6 +8,7 @@ Uma mudança significativa foi no na metologia utilizada na primeira parte do pr
 
 * [Coding Dojo](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Coding-Dojo)
 
+Além disso, também foi utilizada uma tabela com Histórias de Usuário onde cada membro foi designado para uma atividade. 
 
 ## Artefatos  
 * [Plano de Gerenciamento do Escopo](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-do-Escopo)
