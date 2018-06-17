@@ -1,11 +1,12 @@
 # [School Game Framework](https://github.com/Desenho1-2018/School_Game_Framework-/wiki)
 ![FGA](https://i.imgur.com/CG5PDXg.png)
 
-# Framework :electric_plug: 
+# Framework :electric_plug:
 * [Documentação](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Documenta%C3%A7%C3%A3o)
 * [Classificação](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Classifica%C3%A7%C3%A3o)
 * [Especificação](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Especifica%C3%A7%C3%A3o)
 * [Documento de Arquitetura](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Documento-de-Arquitetura)
+* [Licença de Uso]()
 * [Como Usar](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Como-usar)
 * [Coding Dojo](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Coding-Dojo)
 
@@ -23,14 +24,14 @@
 ## [FGA - The Endless Game](https://github.com/Desenho1-2018/FGA-The-Endless-Game)
 
 ***
-# Engenharia de Requisitos :dart: 
+# Engenharia de Requisitos :dart:
 ## Elicitação
 
 * [Criação do Plano de Elicitação](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Reuni%C3%A3o-de-Cria%C3%A7%C3%A3o-do-Plano)
 * [Plano de Elicitação](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Elicita%C3%A7%C3%A3o)
 * [Game Design Document](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Game-Design-Document)
 
-### Técnicas Aplicadas 
+### Técnicas Aplicadas
 
 * [Rich Picture](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Rich-Pictures)
 * [5W2H](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/5W2H)
@@ -45,9 +46,9 @@
 ## Modelagem de Requisitos
    * [Cenários](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Cen%C3%A1rios)
    * [Léxicos](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/L%C3%A9xicos)
-   * [NFR](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/NFR) :cloud: 
-   * [i* - Strategic Dependency Model](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Strategic-Dependency-Model) :star: 
-   * [i* - Strategic Rationale Model](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Strategic-Rationale-Model) :star2: 
+   * [NFR](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/NFR) :cloud:
+   * [i* - Strategic Dependency Model](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Strategic-Dependency-Model) :star:
+   * [i* - Strategic Rationale Model](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Strategic-Rationale-Model) :star2:
 
 ----------------------------------------  
 
