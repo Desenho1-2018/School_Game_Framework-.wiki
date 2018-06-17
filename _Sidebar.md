@@ -2,13 +2,14 @@
 ![FGA](https://i.imgur.com/CG5PDXg.png)
 
 # Framework :electric_plug:
+* [Documento de Arquitetura](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Documento-de-Arquitetura)
 * [Documentação](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Documenta%C3%A7%C3%A3o)
 * [Classificação](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Classifica%C3%A7%C3%A3o)
 * [Especificação](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Especifica%C3%A7%C3%A3o)
-* [Documento de Arquitetura](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Documento-de-Arquitetura)
-* [Licença de Uso](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Licen%C3%A7a-de-Uso)
 * [Como Usar](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Como-usar)
-* [Coding Dojo](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Coding-Dojo)
+* [Gestão do Projeto](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Gest%C3%A3o-do-Projeto)
+  * [Coding Dojo](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Coding-Dojo)
+* [Licença de Uso](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Licen%C3%A7a-de-Uso)
 
 ----------------------------------------
 ## Padrões de Projeto
