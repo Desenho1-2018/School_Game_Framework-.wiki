@@ -16,17 +16,17 @@
 
 # 3. Tecnologia Utilizada
 
-## JPlay
+## 3.1 JPlay
 ![jplay](https://imgur.com/Q8SM8BU.png)
 
 <p align ="justify"> A Jplay foi criada por alunos da Universidade Federal Fluminense. Ela é uma biblioteca para criação de jogos 2D, que faz uso da linguagem Java.
 
-## Java
+## 3.2 Java
 ![java](https://imgur.com/2jUmTvd.png)
 
 <p align ="justify"> Java é uma linguagem de programação interpretada orientada a objetos, foi desenvolvida na década de 90 por uma equipe de programadores chefiada por James Gosling, na empresa Sun Microsystems. Ao contrário das linguagens de programação convencionais que são compiladas para código nativo, a linguagem Java é compilada para um bytecode que é interpretado por uma máquina virtual (Java Virtual Machine, mais conhecida pela sua abreviação JVM).
 
 <p align ="justify"> Ainda é difícil encontrar jogos comerciais nessa linguagem, pouco a pouco a comunidade vai gerando jogos nessa linguagem.
 
-# Referências
+# 4. Referências
 > * [1] PUC-Rio. Disponível em: <https://www.maxwell.vrac.puc-rio.br/8623/8623_3.PDF>. Acessado em: 13 de Junho de 2018.
