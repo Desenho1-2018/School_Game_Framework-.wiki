@@ -1,6 +1,8 @@
 ![FGA](https://i.imgur.com/CG5PDXg.png)
 
-É um jogo de estratégia 2D desenvolvido para a matéria de Desenho de Software da Universidade de Brasília campus Gama. 
+Repositório destinado o framework elaborado a partir do jogo de estratégia 2D desenvolvido para a matéria de Desenho de Software da Universidade de Brasília campus Gama, **FGA - The Endless Game.**
+
+### Para acessar o repositório do jogo FGA - The Endless Game, [clique aqui](https://github.com/Desenho1-2018/FGA-The-Endless-Game).
 
 ## Equipe do Projeto
 
