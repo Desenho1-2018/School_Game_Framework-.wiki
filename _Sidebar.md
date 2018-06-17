@@ -51,11 +51,9 @@
    * [NFR](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/NFR) :cloud:
    * [i* - Strategic Dependency Model](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Strategic-Dependency-Model) :star:
    * [i* - Strategic Rationale Model](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Strategic-Rationale-Model) :star2:
-
-----------------------------------------  
-
-## Diagramas Dinâmicos  
+### Diagramas Dinâmicos  
 * [Storyboard](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Storyboard)  
 
+----------------------------------------  
 ## Material de Apoio
 * [Tutorial JPlay](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Tutorial-JPlay---UFF---Ci%C3%AAncia-da-Computa%C3%A7%C3%A3o)
