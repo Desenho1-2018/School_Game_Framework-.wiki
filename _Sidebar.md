@@ -3,6 +3,7 @@
 
 # Framework :electric_plug:
 * [Documento de Arquitetura](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Documento-de-Arquitetura)
+* [Plano de Elicitação de Requisitos](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Plano-de-Elicita%C3%A7%C3%A3o-de-Requisitos)
 * [Documentação](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Documenta%C3%A7%C3%A3o)
 * [Classificação](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Classifica%C3%A7%C3%A3o)
 * [Especificação](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Especifica%C3%A7%C3%A3o)
