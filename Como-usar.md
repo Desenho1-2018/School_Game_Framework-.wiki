@@ -57,7 +57,8 @@ Seguindo, selecione o botão  ```Add External JARs...``` , localize o arquivo e 
 Modelada de acordo com um Template Method, o Gerador de fases de coleta de itens define o comportamento de uma fase de coleta de itens e capaz de inserir n-objetos na fase e suas posições. Segue o exemplo do uso do gerador de fases de coleta de itens:
 
 <img src="https://i.imgur.com/Zvs5e0Q.png">
-Clique [aqui]( Como usar no código) para ampliar a imagem.
+
+[Clique aqui para ampliar a imagem](https://i.imgur.com/Zvs5e0Q.png)
 
 Na imagem abaixo temos a visão padrão de uma fase de coleta de itens com dois objetos:
 
