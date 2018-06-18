@@ -1,4 +1,4 @@
-![FGA](https://i.imgur.com/CG5PDXg.png)
+![SchoolGame](https://i.imgur.com/EJJgVkd.png)
 
 Repositório destinado ao framework elaborado a partir do jogo de estratégia 2D desenvolvido para a matéria de Desenho de Software da Universidade de Brasília campus Gama, **FGA - The Endless Game.**
 
