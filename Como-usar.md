@@ -4,6 +4,7 @@
 |16/06/2018|1.1|Contextualização e ferramentas|Iolane Andrade|
 |16/06/2018|1.2|como usar|Iolane Andrade|
 |17/06/2018|1.3| Como usar no código; Gerador de fases de coleta de itens |Iolane Andrade|
+|17/06/2018|1.4| Como usar no código; Class Password |Kleber Brito|
 
 
 ## Contextualizando 
@@ -82,4 +83,7 @@ Esse método tem como intuito avaliar um password, e estabelecer a partir desse 
       }
     }
 
+### Class Main Menu 
+
+A classe Main Menu herda da classe Scenario, por tanto ela se comporta como uma das telas do jogo, mas com a capacidade de permitir que um desenvolvedor personalize aspectos do menu sem muito esforço. Entre as possibilidades de customização o desenvolvedor pode customizar o titulo do jogo, como nome do jogo, e a cor e fonte que será usada para escrita e a sua localização na tela. Também é possível customizar a imagem de fundo usada, como é possível customizar o número e o comportamento das opções que aparecem no Menu Principal
 
