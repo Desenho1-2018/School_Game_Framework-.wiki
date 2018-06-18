@@ -100,6 +100,6 @@ Para criarmos um inimigo utilizamos dos seguintes comandos:
 ![Enemy](https://i.imgur.com/DKffCjL.png)
 [Clique aqui para visualizar em tamanho maior](https://i.imgur.com/DKffCjL.png)
 
-E após criado, eles aparecem no jogo da seguinte forma
+E após criado, os personagens não jogáveis aparecem no jogo da seguinte forma
 ![Enemy](https://i.imgur.com/d5tPwhr.png)
 [Clique aqui para visualizar em tamanho maior](https://i.imgur.com/d5tPwhr.png)
