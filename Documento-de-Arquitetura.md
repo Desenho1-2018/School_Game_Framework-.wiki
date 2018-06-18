@@ -48,4 +48,4 @@
 [Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/Desenho1-2018/FGA-The-Endless-Game/img/diagramadeclasse2.jpg) 
 
 ### 4. Estilo Arquitetural
-O estilo arquitetural escolhido para o desenvolvimento do framework foi o Stand-Alone, por projetar uma solução Autossuficiente, da qual não depende de terceiros e ser essencialmente um dos estilos arquiteturais mais simples para se desenvolver
+O estilo arquitetural escolhido para o desenvolvimento do framework foi o Stand-Alone, por projetar uma solução Autossuficiente, da qual não depende de terceiros (servidores especializados) e ser essencialmente um dos estilos arquiteturais mais simples para se desenvolver. Não depende de soluções distribuídas, com comunicações entre clientes e servidores, P2P ou outro.  
