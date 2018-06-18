@@ -4,7 +4,6 @@
 # Framework :electric_plug:
 * [Gestão do Projeto](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Gest%C3%A3o-do-Projeto)
   * [Coding Dojo](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Coding-Dojo)
-
 * [Documento de Arquitetura](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Documento-de-Arquitetura)
 * [Classificação](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Classifica%C3%A7%C3%A3o)
 * [Especificação](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Especifica%C3%A7%C3%A3o)
