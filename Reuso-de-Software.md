@@ -1,7 +1,6 @@
 | Data | Versão | Descrição | Autor |
 |----|------|-------------------------------|-----------|
 | 15/06/2018 | 0.1 | Elaboração do documento | Emanuel Holanda |
-| 15/06/2018 | 0.2 | Formatação | Lucas Souza |
 
 ## Reuso de Software 
 <p align ="justify">  O reuso surgiu quando buscou-se a eliminação de processos não comuns,  onde houve valorização dos aspectos comuns, participação da alta direção e das pessoas. (Maurizio, M.; Ezran, M.Tully).
