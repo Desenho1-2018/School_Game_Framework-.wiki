@@ -20,6 +20,7 @@
   * Sannya Santana de Arvelos
   * Stéfane Bogéa de Souza
   * Taynara de Jesus Carvalho
+  * Iolane Caroline Alves de Andrade
 
 # 5. Plano de Treinamento
 <p align ="justify"> Devido ao curto tempo para o cumprimento dos treinamentos a equipe decidiu por usar como recurso a programação em pares, com o propósito de nivelar o conhecimento de toda a equipe.
