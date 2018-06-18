@@ -6,6 +6,8 @@
 |17/06/2018|1.3| Como usar no código; Gerador de fases de coleta de itens |Iolane Andrade|
 |17/06/2018|1.4| Como usar no código; Class Password |Kleber Brito|
 |18/06/2018|1.5| Como usar no código; Class Main Menu|Mateus Roriz, Rudmar Rodrigues |
+|18/06/2018|1.5| Como usar no código; Class Enemy |Mateus Roriz, Rudmar Rodrigues |
+
 
 ## Contextualizando 
 
@@ -17,15 +19,15 @@ FrozenSpots:
 - [x] Level State Machine
 - [x] Game Object
 - [x] Player
-- [x] ScoreScreen
 
 HotSpots 
 
+- [x] Enemy
 - [x] Level
 - [x] Questions
 - [x] ResultScene
 - [x] Password
-
+- [ ] ScoreScreen
 
 ## Ferramentas
 
@@ -90,3 +92,14 @@ A classe Main Menu herda da classe Scenario, por tanto ela se comporta como uma 
 Abaixo um exemplo do código usado para se estanciar a classe:
 ![MainMenu](https://i.imgur.com/irRwc1s.png)
 [Clique aqui para visualizar em tamanho maior](https://i.imgur.com/irRwc1s.png)
+
+### Class Enemy
+
+A classe Enemy é uma extensão de GameObject onde pode-se definir as características de um personagem não jogável ao jogo, enemyType, damage, lifePoints, speed e reactionType, cada uma delas pode influenciar positivamente ou negativamente um jogador, por suas funções variadas e dinamicidade, foi escolhido o padrão Strategy a ser aplicado para esta classe, onde a classe Enemy carrega todas as informações necessáias para um inimigo, a classe EnemyReacts define as reações possíveis para uma interação do personagem não jogável com o personagem do jogador e a partir desta, é possível criar vários tipos de inimigos a medida que for necessário.
+Para criarmos um inimigo utilizamos dos seguintes comandos:
+![Enemy](https://i.imgur.com/DKffCjL.png)
+[Clique aqui para visualizar em tamanho maior](https://i.imgur.com/DKffCjL.png)
+
+E após criado, eles aparecem no jogo da seguinte forma
+![Enemy](https://i.imgur.com/d5tPwhr.png)
+[Clique aqui para visualizar em tamanho maior](https://i.imgur.com/d5tPwhr.png)
