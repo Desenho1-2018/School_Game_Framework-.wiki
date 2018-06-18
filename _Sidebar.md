@@ -11,6 +11,7 @@
 * [Gestão do Projeto](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Gest%C3%A3o-do-Projeto)
   * [Coding Dojo](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Coding-Dojo)
 * [Licença de Uso](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Licen%C3%A7a-de-Uso)
+* [Contextualização e Embasamento Teórico](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Contextualiza%C3%A7%C3%A3o-e-Embasamento-Te%C3%B3rico)
 
 ----------------------------------------
 ## Padrões de Projeto
