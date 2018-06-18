@@ -66,9 +66,7 @@ Esse método tem como intuito avaliar um password, e estabelecer a partir desse 
 `private void goPassword() {	
 
   switch(password) {
-   
     case("levell"):
-
       this.nextScenario = "Level1";
     break;
     case("introd"):
