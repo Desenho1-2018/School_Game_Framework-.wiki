@@ -56,6 +56,31 @@ Na imagem abaixo temos a visão padrão de uma fase de coleta de itens com dois 
 
 <img src="https://raw.githubusercontent.com/wiki/Desenho1-2018/School_Game_Framework-/imgs/uso-Level-2.png">
 
+### Class Password 
+A classe password ela extends de Scenario, ou seja, caracterizando-se como uma das telas do game, mas contendo uma característica especial: ao final de cada nível do jogo, o jogador será redirecionado para a tela de Score e nessa tela será exibido a menção obtida naquela disciplina e a senha para a próxima fase (caso tenha obtido menção igual ou superior a MM). Essa senha recebida tem como aspecto principal se caracterizar como uma espécie de continue, ou seja, poder dar prosseguimento da fase ao qual o jogador parou, digitando a senha correspondente na tela de password presente no menu principal . Essa classe poderá ser customizável e consequentemente estendida, devido ao fato da senha poder ser personalizada de acordo com o gosto do desenvolvedor. Na imagem abaixo podemos ver o método private void goPassword().
 
+[Clique aqui para visualizar em tamanho maior](https://imgur.com/a/dafACr7)
+
+Esse método tem como intuito avaliar um password, e estabelecer a partir desse password a qual fase do jogo o jogador será redirecionado. Um possível exemplo de implementação é mostrado a seguir, em que o password é aquele exibido na tela de Score e em this.nextScenario é atribuído o cenário correspondente ao qual esse determinado password levará:
+
+`private void goPassword() {
+		
+		switch(password) {
+		case("levell"):
+			this.nextScenario = "Level1";
+			break;
+		case("introd"):
+			this.nextScenario = "IntroductionScene";
+			break;
+		case("finish"):
+			this.nextScenario = "FinishScene";
+		case("libnew"):
+			this.nextScenario = "LevelC1";
+			break;
+		default:
+			this.nextScenario = "PasswordMenu";
+		}
+		
+	}`
 
 
