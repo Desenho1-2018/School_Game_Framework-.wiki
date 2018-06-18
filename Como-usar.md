@@ -7,6 +7,8 @@
 |17/06/2018|1.4| Como usar no código; Class Password |Kleber Brito|
 |18/06/2018|1.5| Como usar no código; Class Main Menu|Mateus Roriz, Rudmar Rodrigues |
 |18/06/2018|1.5| Como usar no código; Class Enemy |Mateus Roriz, Rudmar Rodrigues |
+|18/06/2018|1.5| Arrumando  Como usar no código | Taynara Carvalho |
+
 
 
 ## Contextualizando 
@@ -54,7 +56,7 @@ Seguindo, selecione o botão  ```Add External JARs...``` , localize o arquivo e 
 
 Modelada de acordo com um Template Method, o Gerador de fases de coleta de itens define o comportamento de uma fase de coleta de itens e capaz de inserir n-objetos na fase e suas posições. Segue o exemplo do uso do gerador de fases de coleta de itens:
 
-<img src="https://raw.githubusercontent.com/wiki/Desenho1-2018/School_Game_Framework-/imgs/Uso-Level.png">
+<img src="https://i.imgur.com/Zvs5e0Q.png">
 
 Na imagem abaixo temos a visão padrão de uma fase de coleta de itens com dois objetos:
 
