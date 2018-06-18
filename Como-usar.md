@@ -3,7 +3,7 @@
 |16/06/2018|1.0|Criação do documento|Iolane Andrade|
 |16/06/2018|1.1|Contextualização e ferramentas|Iolane Andrade|
 |16/06/2018|1.2|como usar|Iolane Andrade|
-
+|17/06/2018|1.3| Como usar no código; Gerador de fases de coleta de itens |Iolane Andrade|
 
 
 ## Contextualizando 
