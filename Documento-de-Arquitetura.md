@@ -5,6 +5,7 @@
 | 20/05/2018 | 0.3 | Introdução, finalidade e Diagrama de classe  | Taynara Carvalho |
 | 20/05/2018 | 0.4 | Frozen e Hot Spots | Stéfane Souza |
 | 18/06/2018 | 0.5 | Estilo Arquitetural | Mateus Roriz |
+| 18/06/2018 | 0.6 | Atualização Frozen e Hot Spots | Rudmar Rodrigues |
 
 ## 1. Introdução
 ### 1.1 Finalidade
