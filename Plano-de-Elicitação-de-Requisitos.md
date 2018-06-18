@@ -1,6 +1,7 @@
 | Data | Versão | Descrição | Autor(es) |
 |:----:|:------:|:---------:|:-----:|
 | 15/06/2018 | 1.0 | Plano de Elicitação de Requisitos, Brainstorm, Aplicação do Brainstorm | Stéfane Souza |
+| 18/06/2018 | 1.1 | Observação Participativa | Mateus Roriz|
 
 ## Plano de Elicitação 
 <p align ="justify">Um processo genérico de levantamento e análise pode ter as seguintes atividades, segundo Sommerville:
@@ -30,6 +31,10 @@ Coleta de requisitos: É o processo de interagir com os stakeholders do sistema 
 
 ### Brainstorm 2
 <p align ="justify"> Após essa primeira reunião e ponto de controle, foram observadas que outras partes do jogo poderiam entrar para o escopo dessa segunda fase da matéria. Além de Fase e Questões, a tela de Score (pontuação), Password e Menu Inicial também foram incluídas. Também decidido também que a melhor forma de trabalhar nessa segunda fase seria um Coding Dojo. 
+
+### Observação Participativa 
+<p align ="justify">A observação participativa é uma técnica usada para elicitar requisitos de uma forma participativa, Onde o desenvolvedor passa a agir como um determinado usuário para entender suas necessidades e funcionalidades. Aqui a observação participativa foi utilizada para elicitar os requisitos de um possível usuário-desenvolvedor em cima de um Framework para o jogo desenvolvido na primeira parte da matéria de Desenho e Arquitetura de Software, "FGA- The endless Game".
+
 
 ### Referências Bibliográficas
 > SOMMERVILLE, I., Engenharia de Software, 9ª Edição. São Paulo: Pearson Prentice Hall, 2011.
