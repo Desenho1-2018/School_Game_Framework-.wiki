@@ -2,6 +2,7 @@
 |----|------|-------------------------------|-----------|
 | 20/05/2018 | 0.1 | Criação do documento | Sannya Arvelos |
 | 14/06/2018 | 0.2 | Atualização do documento | Sannya Arvelos, Mateus Roriz |
+| 18/06/2018 | 0.3 | Adicionando objetivo e licença | Kleber Brito |
 
 # 1. Introdução
 <p align ="justify"> O projeto em questão está sendo especificado como um framework. O framework da FGA - The Endless Game é um Framework de Aplicação para o desenvolvimento de jogos 2D. O framework é específico para criação de jogos.
