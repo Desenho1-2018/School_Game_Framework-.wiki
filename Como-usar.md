@@ -41,6 +41,14 @@ Seguindo, selecione o botão  ```Add External JARs...``` , localize o arquivo e 
 
 <img src="https://raw.githubusercontent.com/wiki/Desenho1-2018/School_Game_Framework-/imgs/t3.png">
 
-### Como usar no código
+## Como usar no código
+
+### Gerador de fases de coleta de itens
+
+Modelada de acordo com um Template Method, o Gerador de fases de coleta de itens define o comportamento de uma fase de coleta de itens e capaz de inserir n-objetos na fase e suas posições. Segue o exemplo do uso do gerador de fases de coleta de itens:
+
+<img src="https://raw.githubusercontent.com/wiki/Desenho1-2018/School_Game_Framework-/imgs/Uso-Level.png">
+
+
 
 
