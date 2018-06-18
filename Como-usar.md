@@ -21,8 +21,8 @@ HotSpots
 
 - [x] Level
 - [x] Questions
-- [ ] ResultScene
-- [ ] Password
+- [x] ResultScene
+- [x] Password
 - [ ] ScoreScreen
 
 ## Ferramentas
