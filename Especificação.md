@@ -15,7 +15,7 @@
 
 <p align ="justify"> O Framework caixa cinza tem vantagens de combinação do framework caixa branca e do caixa-preta, assim sendo de fácil  reuso por herança, havendo uma associação dinâmica e definição de interfaces, ou seja, caixa cinza permite adaptação tanto por herança e ligação dinâmica, quanto por composição de componentes.
 
-# 3. Objetivo 
+# 3. Objetivo
 O objetivo deste trabalho é desenvolver um framework que permita ao usuário construir um jogo FGA - The Endless Game em Java, fácil e rapidamente.
 
 O framework disponibilizará componentes úteis e essenciais como Controlador de Jogo e Controlador de Eventos, permitindo assim a customização de elementos como Entidades do Jogo, Transição de telas, Comportamentos programados, Bancos de Dados, etc.
@@ -34,8 +34,8 @@ O framework disponibilizará componentes úteis e essenciais como Controlador de
 
 <p align ="justify"> Ainda é difícil encontrar jogos comerciais nessa linguagem, pouco a pouco a comunidade vai gerando jogos nessa linguagem.
 
-# 5. Referências
-> * [1] PUC-Rio. Disponível em: <https://www.maxwell.vrac.puc-rio.br/8623/8623_3.PDF>. Acessado em: 13 de Junho de 2018.
-
-# 6. Licença
+# 5. Licença
 A licença adotada para o projeto é a [GPL v3](https://github.com/Desenho1-2018/School_Game_Framework-/blob/master/LICENSE)
+
+# 6. Referências
+> * [1] PUC-Rio. Disponível em: <https://www.maxwell.vrac.puc-rio.br/8623/8623_3.PDF>. Acessado em: 13 de Junho de 2018.
