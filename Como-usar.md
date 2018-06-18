@@ -17,6 +17,7 @@ FrozenSpots:
 - [x] Level State Machine
 - [x] Game Object
 - [x] Player
+- [x] ScoreScreen
 
 HotSpots 
 
@@ -24,7 +25,7 @@ HotSpots
 - [x] Questions
 - [x] ResultScene
 - [x] Password
-- [ ] ScoreScreen
+
 
 ## Ferramentas
 
