@@ -11,11 +11,11 @@ Uma mudança significativa foi no na metologia utilizada na primeira parte do pr
 Além disso, também foi utilizada uma tabela com Histórias de Usuário onde cada membro foi designado para uma atividade. 
 
 ## Artefatos  
-* [Plano de Gerenciamento do Escopo](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-do-Escopo)
-* [Plano de Tempo](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Tempo)
-* [Plano de Custos](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Custos)
+* [Plano de Gerenciamento do Escopo](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Plano-de-Gerenciamento-do-Escopo)
+* [Plano de Tempo](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Plano-de-Tempo)
+* [Plano de Custos](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Plano-de-Custos)
 * [Plano de Recursos Humanos](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Plano-de-Recursos-Humanos)
-* [Plano de Comunicação](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Comunica%C3%A7%C3%A3o)
-* [Plano de Gerenciamento de Riscos](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-de-Riscos)
-* [Plano de Partes Interessadas](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Partes-Interessadas)
-* [Plano de Gestão e Configuração de Software](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gest%C3%A3o-e-Configura%C3%A7%C3%A3o-de-Software)
+* [Plano de Comunicação](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Plano-de-Comunica%C3%A7%C3%A3o)
+* [Plano de Gerenciamento de Riscos](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Plano-de-Gerenciamento-de-Riscos)
+* [Plano de Partes Interessadas](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Plano-de-Partes-Interessadas)
+* [Plano de Gestão e Configuração de Software](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Plano-de-Gest%C3%A3o-e-Configura%C3%A7%C3%A3o-de-Software)
