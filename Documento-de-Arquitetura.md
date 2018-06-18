@@ -4,6 +4,7 @@
 | 03/04/2018 | 0.2 | Introdução, Representação da Arquitetura, Restrições e Metas Arquiteturais e Visão Lógica | Stéfane Souza |
 | 20/05/2018 | 0.3 | Introdução, finalidade e Diagrama de classe  | Taynara Carvalho |
 | 20/05/2018 | 0.4 | Frozen e Hot Spots | Stéfane Souza |
+| 18/06/2018 | 0.5 | Estilo Arquitetural | Mateus Roriz |
 
 ## 1. Introdução
 ### 1.1 Finalidade
@@ -45,3 +46,5 @@
 
 [Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/Desenho1-2018/FGA-The-Endless-Game/img/diagramadeclasse2.jpg) 
 
+### 4. Estilo Arquitetural
+O estilo arquitetural escolhido para o desenvolvimento do framework foi o Stand-Alone, por projetar uma solução Autossuficiente, da qual não depende de terceiros e ser essencialmente um dos estilos arquiteturais mais simples para se desenvolver
