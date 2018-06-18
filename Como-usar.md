@@ -65,7 +65,7 @@ Esse método tem como intuito avaliar um password, e estabelecer a partir desse 
 
   private void goPassword() {	
 
-  switch(password) {
+    switch(password) {
 
     case("levell"):
 
@@ -92,7 +92,7 @@ Esse método tem como intuito avaliar um password, e estabelecer a partir desse 
     default:
 
       this.nextScenario = "PasswordMenu";
-  }
+    }
 
   }
 
