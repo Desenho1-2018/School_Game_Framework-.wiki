@@ -3,33 +3,35 @@
 |16/06/2018|1.0|Criação do documento|Iolane Andrade|
 |16/06/2018|1.1|Contextualização e ferramentas|Iolane Andrade|
 |16/06/2018|1.2|como usar|Iolane Andrade|
+|17/06/2018|1.3| Como usar no código; Gerador de fases de coleta de itens |Iolane Andrade|
 
 
-
-### Contextualizando 
+## Contextualizando 
 
 <p align = "justify"> O produto foi desenvolvido em java, com a utilização da IDE Eclipse. o School Game Framework é voltado para a criação de jogos de estratégia de perguntas e respostas e coleta de itens. Este tutorial está baseado no uso da IDE Eclipse. </p>
 
-HotSpots e FrozenSpots:
+FrozenSpots:
 
-- [x] Questions
-- [x] Level
-- [x] Score
-
+- [x] Scenario
 - [x] Level State Machine
 - [x] Game Object
 - [x] Player
-- [x] Scenario
 
+HotSpots 
 
-#### Ferramentas
+- [x] Level
+- [x] Questions
+- [ ] Battle
+- [ ] ScoreScreen
+
+## Ferramentas
 
 Ter instalado:
 
 * Eclipse (versão utilizada: Oxygen)
 
 
-### Como usar?
+## Como usar?
 
 <p align = "justify">  Para a utilização do produto é necessário adicionar o <b>.jar </b> <i>School_Game_Framework-</i> em <i>Referenced Libraries</i>. Para isso siga
 
