@@ -51,7 +51,7 @@ Modelada de acordo com um Template Method, o Gerador de fases de coleta de itens
 
 <img src="https://raw.githubusercontent.com/wiki/Desenho1-2018/School_Game_Framework-/imgs/Uso-Level.png">
 
-Visão padrão de uma fase de coleta de itens com dois objetos
+Na imagem abaixo temos a visão padrão de uma fase de coleta de itens com dois objetos:
 
 <img src="https://raw.githubusercontent.com/wiki/Desenho1-2018/School_Game_Framework-/imgs/uso-Level-2.png">
 
