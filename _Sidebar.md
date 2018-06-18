@@ -15,7 +15,7 @@
 
 ----------------------------------------
 # Engenharia de Requisitos :dart:
-* [Plano de Elicitação de Requisitos](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Plano-de-Elicita%C3%A7%C3%A3o-de-Requisitos)
+* [Plano de Elicitação de Requisitos e Técnicas Utilizadas](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Plano-de-Elicita%C3%A7%C3%A3o-de-Requisitos)
 
 ----------------------------------------
 ## Padrões de Projeto 
