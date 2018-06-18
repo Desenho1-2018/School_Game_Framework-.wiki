@@ -6,30 +6,32 @@
 
 
 
-### Contextualizando 
+## Contextualizando 
 
 <p align = "justify"> O produto foi desenvolvido em java, com a utilização da IDE Eclipse. o School Game Framework é voltado para a criação de jogos de estratégia de perguntas e respostas e coleta de itens. Este tutorial está baseado no uso da IDE Eclipse. </p>
 
-HotSpots e FrozenSpots:
+FrozenSpots:
 
-- [x] Questions
-- [x] Level
-- [x] Score
-
+- [x] Scenario
 - [x] Level State Machine
 - [x] Game Object
 - [x] Player
-- [x] Scenario
 
+HotSpots 
 
-#### Ferramentas
+- [x] Level
+- [x] Questions
+- [ ] Battle
+- [ ] ScoreScreen
+
+## Ferramentas
 
 Ter instalado:
 
 * Eclipse (versão utilizada: Oxygen)
 
 
-### Como usar?
+## Como usar?
 
 <p align = "justify">  Para a utilização do produto é necessário adicionar o <b>.jar </b> <i>School_Game_Framework-</i> em <i>Referenced Libraries</i>. Para isso siga
 
