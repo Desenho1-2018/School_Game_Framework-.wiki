@@ -63,7 +63,7 @@ A classe password ela extends de Scenario, ou seja, caracterizando-se como uma d
 
 Esse método tem como intuito avaliar um password, e estabelecer a partir desse password a qual fase do jogo o jogador será redirecionado. Um possível exemplo de implementação é mostrado a seguir, em que o password é aquele exibido na tela de Score e em this.nextScenario é atribuído o cenário correspondente ao qual esse determinado password levará:
 
-`private void goPassword() {	
+> private void goPassword() {	
 
   switch(password) {
     case("levell"):
@@ -81,6 +81,6 @@ Esse método tem como intuito avaliar um password, e estabelecer a partir desse 
       this.nextScenario = "PasswordMenu";
   }
 
-}`
+}> 
 
 
