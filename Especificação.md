@@ -1,7 +1,7 @@
 | Data | Versão | Descrição | Autor |
 |----|------|-------------------------------|-----------|
 | 20/05/2018 | 0.1 | Criação do documento | Sannya Arvelos |
-| 14/06/2018 | 0.2 | Atualização do documento | Sannya Arvelos, Mateus Roriz |
+| 14/06/2018 | 0.2 | Atualização do documento | Sannya Arvelos, Mateus Roriz, Lucas Souza |
 | 18/06/2018 | 0.3 | Adicionando objetivo e licença | Kleber Brito |
 
 # 1. Introdução
