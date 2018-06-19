@@ -260,3 +260,4 @@ A classe Score é responsável pelo array list de scores.
 	}
 
 ```
+Este exemplo de código funcional pode ser encontrado no seguinte [repositório](https://github.com/Desenho1-2018/LevelQuestion_Example)
