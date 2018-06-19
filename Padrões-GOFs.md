@@ -14,7 +14,7 @@ Existem padrões:
 
 ## Padrões Aplicados
 
-### 1. Singleton: Nas classes Player, Score, ResultScene
+### 1. Singleton: Nas classes Player, ScoreScreen, ResultScene
 ### Exemplo: Classe Score
 ```
 package game;
