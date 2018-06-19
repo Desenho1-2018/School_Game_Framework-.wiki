@@ -104,7 +104,7 @@ public abstract class TemplateCollectLevel extends Level {
 
 ### 3. Strategy: Enemy
 
-O Strategi foi utilizado em Enemy pois cada inimigo possui uma estratégia diferente de funcionamento dentro do jogo.
+O Strategy foi utilizado em Enemy pois cada inimigo possui uma estratégia diferente de funcionamento dentro do jogo.
 
 ### Exemplo:
 ```
