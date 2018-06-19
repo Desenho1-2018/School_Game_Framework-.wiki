@@ -8,6 +8,7 @@
 |18/06/2018|1.5| Como usar no código; Class Main Menu|Mateus Roriz, Rudmar Rodrigues |
 |18/06/2018|1.5| Como usar no código; Class Enemy |Mateus Roriz, Rudmar Rodrigues |
 |18/06/2018|1.5| Arrumando  Como usar no código | Taynara Carvalho |
+|18/06/2018|1.6| Como usar no código: QuestionScreen | Lucas S. Souza |
 
 
 
@@ -111,3 +112,5 @@ Para criarmos um inimigo utilizamos dos seguintes comandos:
 E após criado, os personagens não jogáveis aparecem no jogo da seguinte forma
 ![Enemy](https://i.imgur.com/d5tPwhr.png)
 [Clique aqui para visualizar em tamanho maior](https://i.imgur.com/d5tPwhr.png)
+
+### Class LevelQuestion
