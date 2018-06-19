@@ -3,6 +3,7 @@
 |----|------|-------------------------------|-----------|
 | 13/05/2018 | 0.1 | Padrões de Projeto e Padrões Aplicados | Stéfane Souza |
 | 18/06/2018 | 0.2 | Correção de padrões de projetos aplicados: Singleton | Lucas S. Souza|
+| 18/06/2018 | 0.3 | Adição do padrão State em LevelStateMachine | Lucas S. Souza |
 
 # 0. Padrões de Projeto
 <p align ="justify"> Um padrão de projeto nomeia, abstrai e identifica os aspectos-chave de uma estrutura de projeto comum para torná-la útil para a criação de um projeto orientado a objetos reutilizável. O padrão de projeto identifica as classes e instâncias participantes, seus papéis, colaborações e a distribuição de responsabilidades. Cada padrão de projeto focaliza um problema ou tópico particular de projeto orientado a objetos.  </p>
@@ -169,6 +170,53 @@ public class Enemy extends GameObject {
 	
 }
 
+```
+
+### 4. Estate: Na classe LevelStateMachine
+### Exemplo: Classe LevelStateMachine
+
+```
+public class LevelStateMachine {
+
+	private ArrayList<Scenario> scenarios = new ArrayList<Scenario>();
+	private String actualScene;
+	
+	public void addScenario(Scenario scene) {
+		
+		scenarios.add(scene);
+	}
+	
+	public void removeScenario(String scenarioName) {
+		
+		for( Scenario scene : scenarios) {
+		
+			if(scene.getScenarioName() == scenarioName) {
+				scenarios.remove(scene);
+			}
+			
+		}
+		
+	}
+	
+	public void run(String sceneName) {
+		
+		this.actualScene = sceneName;
+		
+		for( Scenario scene : scenarios) {
+			
+			if(sceneName == scene.getScenarioName()) {
+				
+				this.actualScene = scene.runScenario();
+				this.run(actualScene);
+			
+			}
+			
+		}
+		
+		System.out.println("SCENARIO NOT FOUND!");
+		
+	}
+}
 ```
 
 ## 5. Referências Bibliográficas
