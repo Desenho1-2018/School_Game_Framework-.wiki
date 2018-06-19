@@ -6,6 +6,7 @@
 | 20/05/2018 | 0.4 | Frozen e Hot Spots | Stéfane Souza |
 | 18/06/2018 | 0.5 | Estilo Arquitetural | Mateus Roriz, Kleber Brito |
 | 18/06/2018 | 0.6 | Atualização Frozen e Hot Spots | Rudmar Rodrigues |
+| 18/06/2018 | 0.7 | Atualização Frozen e Hot Spots | Lucas S. Souza |
 
 ## 1. Introdução
 ### 1.1 Finalidade
@@ -27,12 +28,14 @@
 * MainMenu: Tela de inicialização do jogo.
 * Question: Criação das questões a serem respondidas durante o jogo.
 * ResultScene: Tela que informa se o jogador acertou ou errou a questão.
+* Score: Pontuação de 0 a 3 (quatro níveis de pontuação) que são requeridas por ScoreScreen.
+* ScoreScreen: Tela que informa ao jogador sua pontuação após o fluxo de questões.
+* Player: Responsável pela criação completa do personagem principal do jogo (movimentação na tela, rapidez do movimento, controle no teclado,...). FrozenSpot pois seu comportamento não é alterado
 
 ### 2.2 Hot Spots
 * EnemyReacts: Classe responsável por atribuir ao inimigo tipos de reações a colisão com o player.
 * Level: Responsável por criar a base de uma fase do jogo.
-* Player: Responsável pela criação completa do personagem principal do jogo (movimentação na tela, rapidez do movimento, controle no teclado,...)
-* ScoreScreen: Tela responsável por informar os jogador sua pontuação (menção) no jogo após concluir cada fase, fornece password para iniciar o jogo na fase seguinte. 
+
 
 ## 3. Visão Lógica
 <p align ="justify"> FGA - The Endless Game será desenvolvido em Java com a utilização da biblioteca JPlay.
