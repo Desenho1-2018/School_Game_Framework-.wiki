@@ -35,7 +35,7 @@ O framework disponibilizará componentes úteis e essenciais como Controlador de
 <p align ="justify"> Ainda é difícil encontrar jogos comerciais nessa linguagem, pouco a pouco a comunidade vai gerando jogos nessa linguagem.
 
 # 5. Licença
-A licença adotada para o projeto é a [GPL v3](https://github.com/Desenho1-2018/School_Game_Framework-/blob/master/LICENSE)
+A [licença](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Licen%C3%A7a-de-Uso) adotada para o projeto.
 
 # 6. Referências
 > * [1] PUC-Rio. Disponível em: <https://www.maxwell.vrac.puc-rio.br/8623/8623_3.PDF>. Acessado em: 13 de Junho de 2018.
