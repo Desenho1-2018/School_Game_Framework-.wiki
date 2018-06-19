@@ -17,7 +17,7 @@
 <p align = "justify"> O produto foi desenvolvido em java, com a utilização da IDE Eclipse. o School Game Framework é voltado para a criação de jogos de estratégia de perguntas e respostas e coleta de itens. Este tutorial está baseado no uso da IDE Eclipse. </p>
 
 Implementados até o momento:
-#### FrozenSpots:
+
 - [x] Alternative
 - [x] Level State Machine
 - [x] Scenario
@@ -29,7 +29,7 @@ Implementados até o momento:
 - [x] ResultScene
 - [x] ScoreScreen
 
-#### HotSpots
+
 - [x] EnemyReacts
 - [x] Level
 - [x] Player
@@ -67,7 +67,7 @@ Modelada de acordo com um Template Method, o Gerador de fases de coleta de itens
 
 Na imagem abaixo temos a visão padrão de uma fase de coleta de itens com dois objetos:
 
-<img src="https://raw.githubusercontent.com/wiki/Desenho1-2018/School_Game_Framework-/imgs/uso-Level-2.png" height="300" width="500">
+<img src="https://raw.githubusercontent.com/wiki/Desenho1-2018/School_Game_Framework-/imgs/uso-Level-2.png">
 
 ### Class Password 
 A classe password ela extends de Scenario, ou seja, caracterizando-se como uma das telas do game, mas contendo uma característica especial: ao final de cada nível do jogo, o jogador será redirecionado para a tela de Score e nessa tela será exibido a menção obtida naquela disciplina e a senha para a próxima fase (caso tenha obtido menção igual ou superior a MM). Essa senha recebida tem como aspecto principal se caracterizar como uma espécie de continue, ou seja, poder dar prosseguimento da fase ao qual o jogador parou, digitando a senha correspondente na tela de password presente no menu principal . Essa classe poderá ser customizável e consequentemente estendida, devido ao fato da senha poder ser personalizada de acordo com o gosto do desenvolvedor. Na imagem abaixo podemos ver o método private void goPassword().
@@ -107,12 +107,37 @@ Abaixo um exemplo do código usado para se estanciar a classe:
 A classe Enemy é uma extensão de GameObject onde pode-se definir as características de um personagem não jogável ao jogo, enemyType, damage, lifePoints, speed e reactionType, cada uma delas pode influenciar positivamente ou negativamente um jogador, por suas funções variadas e dinamicidade, foi escolhido o padrão Strategy a ser aplicado para esta classe, onde a classe Enemy carrega todas as informações necessáias para um inimigo, a classe EnemyReacts define as reações possíveis para uma interação do personagem não jogável com o personagem do jogador e a partir desta, é possível criar vários tipos de inimigos a medida que for necessário.
 Para criarmos um inimigo utilizamos dos seguintes comandos:
 ![Enemy](https://i.imgur.com/DKffCjL.png)
-
 [Clique aqui para visualizar em tamanho maior](https://i.imgur.com/DKffCjL.png)
 
 E após criado, os personagens não jogáveis aparecem no jogo da seguinte forma
 ![Enemy](https://i.imgur.com/d5tPwhr.png)
-
 [Clique aqui para visualizar em tamanho maior](https://i.imgur.com/d5tPwhr.png)
 
-### Class LevelQuestion
+### Classe LevelQuestion
+
+A classe LevelQuestion é responsável pelo tipo de fase questão. A fase questão possui o desafio de perguntar 3 questões
+de múltipla escolha. Logo tal classe necessita das classes: Question, Alternative, ResultScreen, ScoreScreen, Score.
+
+**Classe LevelQuestion**
+
+A classe LevelQuestion é uma extensão de Level. Possui um array list para receber 3 questões.
+
+**Classe Question**
+
+A classe Question é uma classe que possui uma string responsável pelo Enunciado(statment) da questão e um array list para 4 alternativas.
+
+**Classe Alternative**
+
+A classe Alternative é uma classe que possui uma string como alternativa e um booleano para a definição se aquela é a alternativa verdadeira ou falsa.
+
+**Classe ResultScreen**
+
+A classe ResultScreen também é uma extensão de level. Possui strings de resultado para serem printadas ao usuário após a resposta de uma questão na QuestionLevel. Por ser constante dentro do código e mudar, somente, os seus textos (texto de acerto ou texto de errado) é um singleton.
+
+**Classe ScoreScreen**
+
+A classe ScoreScreen é uma outra extensão de level. Possui um objeto do tipo Score que pode ir de 0 a 3 (4 níveis de scores) e que seus textos (ou significados) devem ser setados pelos usuários.
+
+**Classe Score**
+
+A classe Score é responsável pelo array list de scores.
