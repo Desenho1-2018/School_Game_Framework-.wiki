@@ -134,6 +134,8 @@ A classe Alternative é uma classe que possui uma string como alternativa e um b
 
 **Classe ResultScreen**
 
+![Imgur](https://i.imgur.com/Z5dTObY.png)
+
 A classe ResultScreen também é uma extensão de level. Possui strings de resultado para serem printadas ao usuário após a resposta de uma questão na QuestionLevel. Por ser constante dentro do código e mudar, somente, os seus textos (texto de acerto ou texto de errado) é um singleton.
 
 **Classe ScoreScreen**
