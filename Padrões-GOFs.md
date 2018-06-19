@@ -15,30 +15,44 @@ Existem padrões:
 
 ## Padrões Aplicados
 
-### 1. Singleton: Nas classes Player, Score, ResultScene
+### 1. Singleton: Nas classes Player, ScoreScreen, ResultScene
 ### Exemplo: Classe Score
 ```
-package game;
+//Trecho de Implementação do Singleton em ScoreScreen
 
-import java.util.ArrayList;
+public class ScoreScreen extends Level {
 
-public class Score {
+	private static boolean result = true;
+	private Font font = new Font("Verdana", Font.BOLD, 25);
+	private Font fontResult = new Font("Verdana", Font.BOLD, 40);
+	private static ScoreScreen instanceScoreScreen = null;
+	private static String previousScenario = null;
+	private static String nextScenario = null;
+	private static String nextScreen = null;
+	private static Score score = null;
+	private static int scoreIndex = 0;
 
-	private ArrayList<String> scoreType = new ArrayList<String>();
+	private int resultPosition = 0;
 	
-	public void addScoreType(String type) {
-		if(scoreType.size() <= 3) {
-			scoreType.add(type);
+	private ScoreScreen(Window gameWindow) {
+
+		window = gameWindow;
+		scenarioName = "ScoreScreen";
+		background = new GameImage("src//recursos//sprite//lousa.jpeg");
+		
+	}
+
+	public static ScoreScreen getScoreScreenInstance(Window gameWindow){
+		
+		if(instanceScoreScreen == null) {
+			
+			instanceScoreScreen = new ScoreScreen(gameWindow);
+			return instanceScoreScreen;
 		} else {
-			System.out.println("The number maximum of the types of score is 4");
+			return instanceScoreScreen;
 		}
+		
 	}
-	
-	public String getScoreType(int id) {
-		return scoreType.get(id);
-	}
-
-}
 
 ```
 
