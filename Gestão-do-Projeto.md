@@ -1,14 +1,12 @@
 | Data | Versão | Descrição | Autor(es) |
 |:----:|:------:|:---------:|:-----:|
-| 15/06/2018 | 1.0 | Planejamento da Gestão | Stéfane Souza |
+| 15/06/2018 | 1.0 | Planejamento da Gestão | Stéfane Souza, Lucas Souza |
 
 ## Planejamento da Gestão
 <p align ="justify"> A equipe decidiu por seguir com o mesmo projeto nessa segunda parte da matéria de Desenho de Software, por esse motivo as alterações no planejamento de gestão do grupo e do projeto foram poucas. 
 Uma mudança significativa foi no na metologia utilizada na primeira parte do projeto, foi utilizada uma abordagem que possuía partes do <i>Scrum, RUP, XP e Kanban</i> que a equipe considerou importante. Para essa segunda parte, foi adotada o <b>Coding Dojo</b>.  
 
-* [Coding Dojo](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Coding-Dojo)
-
-Além disso, também foi utilizada uma tabela com Histórias de Usuário onde cada membro foi designado para uma atividade. 
+* [Coding Dojo](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Coding-Dojo) 
 
 ## Artefatos  
 * [Plano de Gerenciamento do Escopo](https://github.com/Desenho1-2018/School_Game_Framework-/wiki/Plano-de-Gerenciamento-do-Escopo)
