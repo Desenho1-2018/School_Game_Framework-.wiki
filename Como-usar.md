@@ -140,6 +140,8 @@ A classe ResultScreen também é uma extensão de level. Possui strings de resul
 
 **Classe ScoreScreen**
 
+![Imgur](https://i.imgur.com/cC7OUZN.png)
+
 A classe ScoreScreen é uma outra extensão de level. Possui um objeto do tipo Score que pode ir de 0 a 3 (4 níveis de scores) e que seus textos (ou significados) devem ser setados pelos usuários.
 
 **Classe Score**
@@ -265,3 +267,5 @@ A classe Score é responsável pelo array list de scores.
 
 ```
 Este exemplo de código funcional pode ser encontrado no seguinte [repositório](https://github.com/Desenho1-2018/LevelQuestion_Example)
+
+Como visto no exemplo acima praticamente todas as telas possuem textos onde o **Usuário Desenvolvedor** instancia somente os objetos e seus significados. Logo as classes são consumidas, somente, sendo todos **Frozen Spots**
