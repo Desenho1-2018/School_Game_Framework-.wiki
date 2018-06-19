@@ -17,7 +17,9 @@ Existem padrões:
 
 ### 1. Singleton: Nas classes Player, ScoreScreen, ResultScene
 ### Exemplo: Classe Score
-```
+
+```javas
+
 //Trecho de Implementação do Singleton em ScoreScreen
 
 public class ScoreScreen extends Level {
