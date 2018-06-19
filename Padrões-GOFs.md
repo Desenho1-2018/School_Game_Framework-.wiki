@@ -2,8 +2,9 @@
 | Data | Versão | Descrição | Autor |
 |----|------|-------------------------------|-----------|
 | 13/05/2018 | 0.1 | Padrões de Projeto e Padrões Aplicados | Stéfane Souza |
-| 18/06/2018 | 0.2 | Atualização dos padrões de projetos aplicados: Singleton | Lucas S. Souza|
+| 18/06/2018 | 0.2 | Atualização de padrões de projetos aplicados: Singleton | Lucas S. Souza|
 | 18/06/2018 | 0.3 | Adição do padrão State em LevelStateMachine | Lucas S. Souza |
+| 18/06/2018 |0.4 | Justificativa dos padrões | Lucas S. Souza |
 
 # 0. Padrões de Projeto
 <p align ="justify"> Um padrão de projeto nomeia, abstrai e identifica os aspectos-chave de uma estrutura de projeto comum para torná-la útil para a criação de um projeto orientado a objetos reutilizável. O padrão de projeto identifica as classes e instâncias participantes, seus papéis, colaborações e a distribuição de responsabilidades. Cada padrão de projeto focaliza um problema ou tópico particular de projeto orientado a objetos.  </p>
@@ -16,8 +17,12 @@ Existem padrões:
 
 ## Padrões Aplicados
 
-### 1. Singleton: Nas classes Player, ScoreScreen, ResultScene
+### 1. Singleton: Nas classes Player, ScoreScreen, ResultScreen
+
+O padrão singleton foi utilizado nas classes Player, ScoreScreen e ResultScreen pois cada um destes objetos não é deletado do jogo e não necessita mais de uma criação. Isso acontece pois cada um deles muda somente de estado dentro do sistema.
+
 ### Exemplo: Classe Score
+
 
 ```javas
 
@@ -60,6 +65,9 @@ public class ScoreScreen extends Level {
 ```
 
 ### 2. Template Method: TemplateCollectLevel
+
+O template method foi utilizado na TemplateCollectLevel pois facilita na formalização do comportamento da CollectLevel já que define o passo-a-passo do level.
+
 ### Exemplo:
 ```
 package game;
@@ -95,6 +103,9 @@ public abstract class TemplateCollectLevel extends Level {
 ```
 
 ### 3. Strategy: Enemy
+
+O Strategi foi utilizado em Enemy pois cada inimigo possui uma estratégia diferente de funcionamento dentro do jogo.
+
 ### Exemplo:
 ```
 package game;
@@ -173,6 +184,9 @@ public class Enemy extends GameObject {
 ```
 
 ### 4. Estate: Na classe LevelStateMachine
+
+Permite a um objeto alterar seu comportamento quando o seu estado interno muda. O objeto parecerá ter mudado sua classe.
+
 ### Exemplo: Classe LevelStateMachine
 
 ```
