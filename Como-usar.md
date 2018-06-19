@@ -107,10 +107,12 @@ Abaixo um exemplo do código usado para se estanciar a classe:
 A classe Enemy é uma extensão de GameObject onde pode-se definir as características de um personagem não jogável ao jogo, enemyType, damage, lifePoints, speed e reactionType, cada uma delas pode influenciar positivamente ou negativamente um jogador, por suas funções variadas e dinamicidade, foi escolhido o padrão Strategy a ser aplicado para esta classe, onde a classe Enemy carrega todas as informações necessáias para um inimigo, a classe EnemyReacts define as reações possíveis para uma interação do personagem não jogável com o personagem do jogador e a partir desta, é possível criar vários tipos de inimigos a medida que for necessário.
 Para criarmos um inimigo utilizamos dos seguintes comandos:
 ![Enemy](https://i.imgur.com/DKffCjL.png)
+
 [Clique aqui para visualizar em tamanho maior](https://i.imgur.com/DKffCjL.png)
 
 E após criado, os personagens não jogáveis aparecem no jogo da seguinte forma
 ![Enemy](https://i.imgur.com/d5tPwhr.png)
+
 [Clique aqui para visualizar em tamanho maior](https://i.imgur.com/d5tPwhr.png)
 
 ### Class LevelQuestion
