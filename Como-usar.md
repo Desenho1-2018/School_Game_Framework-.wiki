@@ -118,7 +118,7 @@ E após criado, os personagens não jogáveis aparecem no jogo da seguinte forma
 A classe LevelQuestion é responsável pelo tipo de fase questão. A fase questão possui o desafio de perguntar 3 questões
 de múltipla escolha. Logo tal classe necessita das classes: Question, Alternative, ResultScreen, ScoreScreen, Score.
 
-[Imgur](https://i.imgur.com/XPRve2B.png)
+![Imgur](https://i.imgur.com/XPRve2B.png)
 
 **Classe LevelQuestion**
 
