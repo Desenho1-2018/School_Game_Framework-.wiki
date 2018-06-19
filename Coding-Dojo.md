@@ -1,6 +1,6 @@
 | Data | Versão | Descrição | Autor(es) |
 |:----:|:------:|:---------:|:-----:|
-| 15/06/2018 | 1.0 | Coding Dojo, Valores | Stéfane Souza |
+| 15/06/2018 | 1.0 | Coding Dojo, Valores | Stéfane Souza, Lucas Souza |
 
 ## Coding Dojo
 <p align ="justify"> Dojo, (pronuncia-se Dojô) é uma palavra de origem japonesa e significa “local de treinamento”. Coding Dojo ou Dojo de Programação é uma reunião entre desenvolvedores para aprimorar técnicas e metodologias de programação. Inspirado em fundamentos das artes marciais japonesas um dojo é um local de colaboração e não de competição, onde o principal objetivo é aprender. Esses encontros permitem que programadores com diversos níveis de experiência possam interagir para melhorar habilidades técnicas e de socialização de maneira informal. Não existe uma freqüência exata entre as reuniões que podem ser semanais, quinzenais ou mensais, de acordo com a disponibilidade e necessidade do grupo.Cada dojo pode ter suas regras específicas de tempo ou funcionamento. [3]
