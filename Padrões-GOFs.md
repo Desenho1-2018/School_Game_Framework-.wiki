@@ -2,6 +2,7 @@
 | Data | Versão | Descrição | Autor |
 |----|------|-------------------------------|-----------|
 | 13/05/2018 | 0.1 | Padrões de Projeto e Padrões Aplicados | Stéfane Souza |
+| 18/06/2018 | 0.2 | Correção de padrões de projetos aplicados: Singleton | Lucas S. Souza|
 
 # 0. Padrões de Projeto
 <p align ="justify"> Um padrão de projeto nomeia, abstrai e identifica os aspectos-chave de uma estrutura de projeto comum para torná-la útil para a criação de um projeto orientado a objetos reutilizável. O padrão de projeto identifica as classes e instâncias participantes, seus papéis, colaborações e a distribuição de responsabilidades. Cada padrão de projeto focaliza um problema ou tópico particular de projeto orientado a objetos.  </p>
@@ -14,7 +15,7 @@ Existem padrões:
 
 ## Padrões Aplicados
 
-### 1. Singleton: Nas classes Player, ScoreScreen, ResultScene
+### 1. Singleton: Nas classes Player, Score, ResultScene
 ### Exemplo: Classe Score
 ```
 package game;
