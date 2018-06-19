@@ -17,7 +17,7 @@
 <p align = "justify"> O produto foi desenvolvido em java, com a utilização da IDE Eclipse. o School Game Framework é voltado para a criação de jogos de estratégia de perguntas e respostas e coleta de itens. Este tutorial está baseado no uso da IDE Eclipse. </p>
 
 Implementados até o momento:
-
+#### FrozenSpots:
 - [x] Alternative
 - [x] Level State Machine
 - [x] Scenario
@@ -29,7 +29,7 @@ Implementados até o momento:
 - [x] ResultScene
 - [x] ScoreScreen
 
-
+#### HotSpots
 - [x] EnemyReacts
 - [x] Level
 - [x] Player
@@ -67,7 +67,7 @@ Modelada de acordo com um Template Method, o Gerador de fases de coleta de itens
 
 Na imagem abaixo temos a visão padrão de uma fase de coleta de itens com dois objetos:
 
-<img src="https://raw.githubusercontent.com/wiki/Desenho1-2018/School_Game_Framework-/imgs/uso-Level-2.png">
+<img src="https://raw.githubusercontent.com/wiki/Desenho1-2018/School_Game_Framework-/imgs/uso-Level-2.png" height="300" width="500">
 
 ### Class Password 
 A classe password ela extends de Scenario, ou seja, caracterizando-se como uma das telas do game, mas contendo uma característica especial: ao final de cada nível do jogo, o jogador será redirecionado para a tela de Score e nessa tela será exibido a menção obtida naquela disciplina e a senha para a próxima fase (caso tenha obtido menção igual ou superior a MM). Essa senha recebida tem como aspecto principal se caracterizar como uma espécie de continue, ou seja, poder dar prosseguimento da fase ao qual o jogador parou, digitando a senha correspondente na tela de password presente no menu principal . Essa classe poderá ser customizável e consequentemente estendida, devido ao fato da senha poder ser personalizada de acordo com o gosto do desenvolvedor. Na imagem abaixo podemos ver o método private void goPassword().
