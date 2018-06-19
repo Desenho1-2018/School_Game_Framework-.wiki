@@ -2,7 +2,7 @@
 | Data | Versão | Descrição | Autor |
 |----|------|-------------------------------|-----------|
 | 13/05/2018 | 0.1 | Padrões de Projeto e Padrões Aplicados | Stéfane Souza |
-| 18/06/2018 | 0.2 | Correção de padrões de projetos aplicados: Singleton | Lucas S. Souza|
+| 18/06/2018 | 0.2 | Atualização dos padrões de projetos aplicados: Singleton | Lucas S. Souza|
 | 18/06/2018 | 0.3 | Adição do padrão State em LevelStateMachine | Lucas S. Souza |
 
 # 0. Padrões de Projeto
