@@ -31,11 +31,11 @@ HotSpots
 - [x] Password
 - [ ] ScoreScreen
 
-## Ferramentas
+## Pré Requisitos do Framework
 
-Ter instalado:
-
-* Eclipse (versão utilizada: Oxygen)
+* Java versão 8 ou superior
+* Biblioteca JPlay 3.0
+* Recomendação da IDE utilizada do projeto: Eclipse (versão utilizada: Oxygen)
 
 
 ## Como usar?
